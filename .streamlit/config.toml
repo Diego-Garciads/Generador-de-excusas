@@ -1,0 +1,11 @@
+# Tema de la app de Streamlit (colores de Valencia: azul de azulejo y naranja)
+[theme]
+base = "light"
+primaryColor = "#F08A24"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF0FA"
+textColor = "#1C2230"
+
+[client]
+# oculta el menú "Deploy" de Streamlit
+toolbarMode = "minimal"
