@@ -1,5 +1,6 @@
 import re
 import time
+from urllib.parse import quote
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
@@ -202,10 +203,25 @@ def extraer_ruta_modo(driver, origen, destino, modo):
     }
 
 
+def preparar_lugar(texto):
+    """Prepara un lugar para la URL de Google Maps.
+
+    Acepta coordenadas ('39.4699, -0.3763') o una dirección ('Plaza del Ayuntamiento, Valencia').
+    Las direcciones se codifican para la URL (los espacios pasan a %20, etc.).
+    """
+    texto = texto.strip()
+    if re.fullmatch(r"-?\d+(\.\d+)?\s*,\s*-?\d+(\.\d+)?", texto):
+        return texto.replace(" ", "")        # coordenadas: solo quitamos espacios
+    return quote(texto, safe=",")            # dirección: codificada para la URL
+
+
 def obtener_rutas_multimodal(coord_origen, coord_destino, headless=True):
-    """Calcula el itinerario para coche, metro y caminando."""
-    origen = coord_origen.replace(" ", "")
-    destino = coord_destino.replace(" ", "")
+    """Calcula el itinerario para coche, metro y caminando.
+
+    coord_origen y coord_destino pueden ser coordenadas o direcciones.
+    """
+    origen = preparar_lugar(coord_origen)
+    destino = preparar_lugar(coord_destino)
 
     opciones = Options()
     if headless:

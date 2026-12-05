@@ -1,7 +1,8 @@
 import json
+import sys
 from socket import *
 
-SERVER_IP = "127.0.0.1"
+SERVER_IP = "127.0.0.1"   # por defecto, el propio equipo; se puede cambiar al arrancar
 SERVER_PORT = 12000
 
 OPCIONES = {
@@ -14,12 +15,21 @@ OPCIONES = {
 }
 
 
-def enviar_peticion(payload, timeout=15):
+def enviar_peticion(payload, timeout=15, ip=None, puerto=None):
+    """Envía una petición JSON al servidor y devuelve su respuesta (un diccionario).
+
+    Protocolo: 1) conectar, 2) enviar la petición y cerrar el lado de escritura
+    (así el servidor sabe que el mensaje ha terminado), 3) leer la respuesta hasta
+    que el servidor cierra la conexión.
+    """
+    ip = ip or SERVER_IP
+    puerto = puerto or SERVER_PORT
     clientSocket = socket(AF_INET, SOCK_STREAM)
     clientSocket.settimeout(timeout)
     try:
-        clientSocket.connect((SERVER_IP, SERVER_PORT))
+        clientSocket.connect((ip, puerto))
         clientSocket.sendall(json.dumps(payload).encode("utf-8"))
+        clientSocket.shutdown(SHUT_WR)   # "he terminado de enviar"
 
         chunks = []
         while True:
@@ -34,6 +44,14 @@ def enviar_peticion(payload, timeout=15):
 
 
 def main():
+    global SERVER_IP
+    # IP del servidor: como argumento (python src/cliente.py 192.168.1.35) o preguntando
+    if len(sys.argv) > 1:
+        SERVER_IP = sys.argv[1]
+    else:
+        SERVER_IP = input(f"IP del servidor (Enter = {SERVER_IP}): ").strip() or SERVER_IP
+    print(f"Conectando con el servidor {SERVER_IP}:{SERVER_PORT}\n")
+
     print("========================================")
     print("   GENERADOR DE EXCUSAS - CLIENTE")
     print("========================================")
@@ -55,12 +73,13 @@ def main():
             break
 
         if opcion == "7":
-            print("\nIntroduce las coordenadas en formato latitud,longitud (ej: 39.4699,-0.3763)")
-            origen = input("Coordenadas de INICIO: ").strip()
-            destino = input("Coordenadas de DESTINO: ").strip()
+            print("\nIntroduce una dirección (ej: Plaza del Ayuntamiento, Valencia)")
+            print("o unas coordenadas latitud,longitud (ej: 39.4699,-0.3763)")
+            origen = input("ORIGEN: ").strip()
+            destino = input("DESTINO: ").strip()
 
             if not origen or not destino:
-                print("Debes introducir ambas coordenadas.")
+                print("Debes introducir el origen y el destino.")
                 continue
 
             print("Calculando rutas en coche, metro y caminando en Google Maps (espera ~10-15s)...")

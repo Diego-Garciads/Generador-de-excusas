@@ -1,5 +1,6 @@
 import json
 import random
+import threading
 import unicodedata
 from socket import *
 import generador
@@ -7,8 +8,15 @@ import homogeneizar
 import main as pipeline
 import rutas_maps
 
-HOST = ""
+HOST = ""            # "" = escuchar en todas las interfaces (acepta clientes de otros equipos)
 PORT = 12000
+TAM_MAXIMO = 1_000_000  # tamaño máximo de una petición, en bytes (protección)
+
+# Datos compartidos entre todos los hilos. Cada cliente se atiende en un hilo distinto,
+# así que el acceso a los datos se protege con un cerrojo (lock).
+datos_memoria = []
+cerrojo_datos = threading.Lock()
+cerrojo_actualizacion = threading.Lock()   # evita dos actualizaciones a la vez
 
 
 def normalizar_texto(t):
@@ -75,102 +83,164 @@ def generar_excusa_por_modo(datos_memoria, modo, info_ruta):
     if elegido["fuente"] in ("dgt", "eventos"):
         desc = "había " + desc
 
-    extra_ruta = f" al pasar por {', '.join(vias[:2])}" if vias else ""
+    # Sin coincidencia en el trayecto: la excusa es real, pero NO se dice que esté en la ruta
     return {
-        "excusa": f"{random.choice(generador.INICIOS)}{desc}{extra_ruta}.",
+        "excusa": f"{random.choice(generador.INICIOS)}{desc}.",
         "coincidencia_exacta": False,
         "fuente": generador.NOMBRE_FUENTE.get(elegido["fuente"], elegido["fuente"]),
         "zona": elegido.get("zona") or "Valencia",
     }
 
 
+def ip_local():
+    """IP de este equipo en la red local, para decirles a los clientes a dónde conectarse."""
+    s = socket(AF_INET, SOCK_DGRAM)
+    try:
+        s.connect(("8.8.8.8", 80))  # no envía nada: solo sirve para que el sistema elija la interfaz
+        return s.getsockname()[0]
+    except OSError:
+        return "127.0.0.1"
+    finally:
+        s.close()
+
+
+def recibir_mensaje(conexion):
+    """Lee la petición completa.
+
+    TCP entrega un flujo de bytes: un mensaje puede llegar en varios trozos. El cliente,
+    al terminar de enviar, cierra su lado de escritura (shutdown), así que leemos
+    hasta que recv devuelve b"" (fin del mensaje).
+    """
+    partes = []
+    total = 0
+    while True:
+        parte = conexion.recv(4096)
+        if not parte:
+            break
+        partes.append(parte)
+        total += len(parte)
+        if total > TAM_MAXIMO:
+            raise ValueError("Petición demasiado grande")
+    return b"".join(partes)
+
+
+def procesar_peticion(peticion, ip_cliente):
+    """Decide qué hacer según el campo 'accion' y devuelve la respuesta (un diccionario)."""
+    global datos_memoria
+    accion = peticion.get("accion", "pedir_excusa")
+
+    with cerrojo_datos:
+        datos = datos_memoria   # copia de la referencia: si otro hilo actualiza, no nos afecta a medias
+
+    if accion == "pedir_excusa":
+        tipo = peticion.get("tipo")
+        excusa, registro = generador.generar_excusa(datos, tipo=tipo)
+        print(f"[PETICIÓN] {ip_cliente} pidió tipo='{tipo}' -> Enviada excusa.")
+        if excusa is None:
+            return {"estado": "sin_datos", "mensaje": f"No hay datos disponibles para el tipo '{tipo}'."}
+        return {
+            "estado": "ok",
+            "excusa": excusa,
+            "fuente": generador.NOMBRE_FUENTE.get(registro["fuente"], registro["fuente"]),
+            "zona": registro.get("zona") or "Valencia",
+            "tipo": registro.get("tipo"),
+        }
+
+    if accion == "excusa_ruta":
+        origen = peticion.get("origen", "").strip()
+        destino = peticion.get("destino", "").strip()
+        if not origen or not destino:
+            return {"estado": "error", "mensaje": "Faltan el origen o el destino."}
+        print(f"[RUTA MULTIMODAL] {ip_cliente} consulta ({origen}) -> ({destino})...")
+
+        rutas = rutas_maps.obtener_rutas_multimodal(origen, destino, headless=True)
+        detalles_modos = {}
+        for modo in ("coche", "metro", "caminando"):
+            info = rutas.get(modo, {"duracion": "No disponible", "vias": [], "pasos": []})
+            excusa_info = generar_excusa_por_modo(datos, modo, info)
+            detalles_modos[modo] = {
+                "duracion": info["duracion"],
+                "vias": info["vias"],
+                "excusa": excusa_info["excusa"],
+                "coincidencia_exacta": excusa_info["coincidencia_exacta"],
+                "fuente": excusa_info["fuente"],
+                "zona": excusa_info["zona"],
+            }
+        print(f"[RUTA MULTIMODAL] Enviados itinerarios de coche, metro y caminando a {ip_cliente}.")
+        return {"estado": "ok", "modos": detalles_modos}
+
+    if accion == "actualizar_datos":
+        # Si ya hay una actualización en marcha, no se lanza otra
+        if not cerrojo_actualizacion.acquire(blocking=False):
+            return {"estado": "error", "mensaje": "Ya hay una actualización en marcha. Prueba en un momento."}
+        try:
+            print(f"[ACTUALIZACIÓN] {ip_cliente} solicitó recargar datos de APIs...")
+            pipeline.descargar_todo()
+            homogeneizar.main()
+            nuevos = generador.cargar_datos()
+            with cerrojo_datos:
+                datos_memoria = nuevos
+            print("[ACTUALIZACIÓN] Completada con éxito.")
+            return {"estado": "ok", "mensaje": f"Datos actualizados en el servidor ({len(nuevos)} registros)."}
+        finally:
+            cerrojo_actualizacion.release()
+
+    if accion == "estado":
+        # Petición ligera para comprobar que el servidor responde (la usa la app de Streamlit)
+        por_tipo = {}
+        for r in datos:
+            por_tipo[r["tipo"]] = por_tipo.get(r["tipo"], 0) + 1
+        return {"estado": "ok", "registros": len(datos), "tipos": sorted(por_tipo), "por_tipo": por_tipo}
+
+    return {"estado": "error", "mensaje": "Acción no válida."}
+
+
+def atender_cliente(connectionSocket, clientAddress):
+    """Atiende UNA conexión: recibe la petición, la procesa y envía la respuesta.
+
+    Se ejecuta en su propio hilo, así que mientras un cliente espera una ruta
+    (que tarda ~15 s), los demás siguen siendo atendidos.
+    """
+    try:
+        mensaje_bytes = recibir_mensaje(connectionSocket)
+        if not mensaje_bytes:
+            return
+        peticion = json.loads(mensaje_bytes.decode("utf-8"))
+        respuesta = procesar_peticion(peticion, clientAddress[0])
+    except Exception as e:
+        respuesta = {"estado": "error", "mensaje": f"Error interno: {str(e)}"}
+
+    try:
+        connectionSocket.sendall(json.dumps(respuesta, ensure_ascii=False).encode("utf-8"))
+    except OSError:
+        pass  # el cliente se ha desconectado antes de recibir la respuesta
+    finally:
+        connectionSocket.close()   # cerrar indica al cliente que la respuesta ha terminado
+
+
 def iniciar_servidor():
+    global datos_memoria
     datos_memoria = cargar_datos_seguro()
 
-    serverSocket = socket(AF_INET, SOCK_STREAM)
-    serverSocket.setsockopt(SOL_SOCKET, SO_REUSEADDR, 1)
+    serverSocket = socket(AF_INET, SOCK_STREAM)          # TCP sobre IPv4
+    serverSocket.setsockopt(SOL_SOCKET, SO_REUSEADDR, 1)  # reutilizar el puerto al reiniciar
     serverSocket.bind((HOST, PORT))
     serverSocket.listen(5)
 
     print(f"\n>>> SERVIDOR LISTO en el puerto {PORT} <<<")
+    print(f"Los clientes de otros equipos deben conectarse a: {ip_local()}:{PORT}")
     print("Esperando peticiones de usuarios (Ctrl+C para apagar)...\n")
 
-    while True:
-        connectionSocket, clientAddress = serverSocket.accept()
-        try:
-            mensaje_bytes = connectionSocket.recv(4096)
-            if not mensaje_bytes:
-                connectionSocket.close()
-                continue
-
-            peticion = json.loads(mensaje_bytes.decode("utf-8"))
-            accion = peticion.get("accion", "pedir_excusa")
-
-            if accion == "pedir_excusa":
-                tipo = peticion.get("tipo")
-                excusa, registro = generador.generar_excusa(datos_memoria, tipo=tipo)
-
-                if excusa is None:
-                    respuesta = {
-                        "estado": "sin_datos",
-                        "mensaje": f"No hay datos disponibles para el tipo '{tipo}'."
-                    }
-                else:
-                    fuente_legible = generador.NOMBRE_FUENTE.get(registro["fuente"], registro["fuente"])
-                    respuesta = {
-                        "estado": "ok",
-                        "excusa": excusa,
-                        "fuente": fuente_legible,
-                        "zona": registro.get("zona") or "Valencia",
-                        "tipo": registro.get("tipo")
-                    }
-                print(f"[PETICIÓN] {clientAddress[0]} pidió tipo='{tipo}' -> Enviada excusa.")
-
-            elif accion == "excusa_ruta":
-                origen = peticion.get("origen", "").strip()
-                destino = peticion.get("destino", "").strip()
-                print(f"[RUTA MULTIMODAL] {clientAddress[0]} consulta ({origen}) -> ({destino})...")
-
-                rutas = rutas_maps.obtener_rutas_multimodal(origen, destino, headless=True)
-                detalles_modos = {}
-
-                for modo in ("coche", "metro", "caminando"):
-                    info = rutas.get(modo, {"duracion": "No disponible", "vias": [], "pasos": []})
-                    excusa_info = generar_excusa_por_modo(datos_memoria, modo, info)
-                    detalles_modos[modo] = {
-                        "duracion": info["duracion"],
-                        "vias": info["vias"],
-                        "excusa": excusa_info["excusa"],
-                        "coincidencia_exacta": excusa_info["coincidencia_exacta"],
-                        "fuente": excusa_info["fuente"],
-                        "zona": excusa_info["zona"],
-                    }
-
-                respuesta = {
-                    "estado": "ok",
-                    "modos": detalles_modos,
-                }
-                print(f"[RUTA MULTIMODAL] Enviados itinerarios de coche, metro y caminando a {clientAddress[0]}.")
-
-            elif accion == "actualizar_datos":
-                print(f"[ACTUALIZACIÓN] {clientAddress[0]} solicitó recargar datos de APIs...")
-                pipeline.descargar_todo()
-                homogeneizar.main()
-                datos_memoria = generador.cargar_datos()
-                respuesta = {
-                    "estado": "ok",
-                    "mensaje": f"Datos actualizados en el servidor ({len(datos_memoria)} registros)."
-                }
-                print("[ACTUALIZACIÓN] Completada con éxito.")
-
-            else:
-                respuesta = {"estado": "error", "mensaje": "Acción no válida."}
-
-        except Exception as e:
-            respuesta = {"estado": "error", "mensaje": f"Error interno: {str(e)}"}
-
-        connectionSocket.sendall(json.dumps(respuesta, ensure_ascii=False).encode("utf-8"))
-        connectionSocket.close()
+    try:
+        while True:
+            connectionSocket, clientAddress = serverSocket.accept()
+            # Un hilo por cliente: el bucle vuelve enseguida a aceptar nuevas conexiones
+            hilo = threading.Thread(target=atender_cliente, args=(connectionSocket, clientAddress), daemon=True)
+            hilo.start()
+    except KeyboardInterrupt:
+        print("\nServidor apagado.")
+    finally:
+        serverSocket.close()
 
 
 if __name__ == "__main__":
