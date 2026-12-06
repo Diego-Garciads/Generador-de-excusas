@@ -1,6 +1,6 @@
 # Generador de excusas
 
-Proyecto de Adquisición y Transmisión de Datos (ATD). Genera excusas a partir de datos reales y actuales de Valencia: tráfico (DGT), calles cortadas (Ayuntamiento), Valenbisi, paradas de la EMT y meteorología (AEMET), y rutas de Google Maps.
+Proyecto de Adquisición y Transmisión de Datos (ATD). Genera excusas a partir de datos reales y actuales de Valencia: tráfico (DGT), calles cortadas (Ayuntamiento), Valenbisi y meteorología (AEMET), y rutas de Google Maps.
 
 ## Instalación
 
@@ -49,7 +49,7 @@ Para ejecutar solo el proceso de datos, sin servidor:
 ```
 python src/main.py                    # descarga los datos, los homogeneiza y genera una excusa
 python src/main.py --sin-descargar    # usa los datos ya guardados en data/
-python src/main.py --tipo trafico     # excusa de un tipo: trafico, obras, corte_calle, bici, meteo, bus
+python src/main.py --tipo trafico     # excusa de un tipo: trafico, obras, corte_calle, bici, meteo
 ```
 
 ## Estructura
@@ -73,6 +73,5 @@ python src/main.py --tipo trafico     # excusa de un tipo: trafico, obras, corte
 - DGT: incidencias de tráfico
 - Ayuntamiento de Valencia (geoportal): obras y cortes de calle
 - Valenbisi: disponibilidad de las estaciones
-- EMT Valencia: operatividad de las paradas de autobús
 - AEMET OpenData: observaciones meteorológicas. Fuente: © AEMET
 - Google Maps: rutas en coche, transporte público y a pie
