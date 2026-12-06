@@ -10,11 +10,20 @@ Uso (con servidor.py ya encendido):
 import html
 import json
 import re
+import sys
 from datetime import datetime
 
 import streamlit as st
 
 import cliente  # reutilizamos enviar_peticion(): la comunicación por sockets
+
+# Una app de Streamlit no se ejecuta con "python app.py": la tiene que arrancar Streamlit.
+if not st.runtime.exists():
+    sys.exit("Esta app se abre con:  streamlit run src/app.py   (o: python -m streamlit run src/app.py)")
+
+# Servidor al que se conecta la app (se rellena con lo que se escribe en la barra lateral)
+IP = "127.0.0.1"
+PUERTO = 12000
 
 # Tipos de excusa: etiqueta que ve el usuario -> tipo que entiende el servidor
 TIPOS = {
@@ -148,7 +157,7 @@ def pedir(payload, pestana, timeout=15):
 
     Devuelve la respuesta, o None si no se ha podido hablar con el servidor.
     """
-    ip, puerto = st.session_state.ip, int(st.session_state.puerto)
+    ip, puerto = IP, PUERTO
     try:
         respuesta = cliente.enviar_peticion(payload, timeout=timeout, ip=ip, puerto=puerto)
     except ConnectionRefusedError:
@@ -168,8 +177,7 @@ def pedir(payload, pestana, timeout=15):
 def estado_servidor():
     """Pregunta al servidor cuántas incidencias tiene. None si no responde."""
     try:
-        r = cliente.enviar_peticion({"accion": "estado"}, timeout=3,
-                                    ip=st.session_state.ip, puerto=int(st.session_state.puerto))
+        r = cliente.enviar_peticion({"accion": "estado"}, timeout=3, ip=IP, puerto=PUERTO)
         return r if r.get("estado") == "ok" and "registros" in r else None
     except OSError:
         return None
@@ -219,12 +227,12 @@ st.markdown(ESTILO, unsafe_allow_html=True)
 # Barra lateral: a qué servidor nos conectamos
 with st.sidebar:
     st.subheader("Conexión")
-    st.text_input("IP del servidor", value="127.0.0.1", key="ip",
-                  help="127.0.0.1 si servidor.py está en este ordenador; si no, la IP que muestra al arrancar.")
-    st.number_input("Puerto", value=12000, step=1, key="puerto")
+    IP = st.text_input("IP del servidor", value="127.0.0.1",
+                       help="127.0.0.1 si servidor.py está en este ordenador; si no, la IP que muestra al arrancar.").strip()
+    PUERTO = int(st.number_input("Puerto", value=12000, step=1))
     estado = estado_servidor()
     if estado:
-        st.success(f"Conectado a {st.session_state.ip}:{int(st.session_state.puerto)}")
+        st.success(f"Conectado a {IP}:{PUERTO}")
     else:
         st.error("Sin conexión con el servidor")
     st.caption("Esta página es un cliente: pide las excusas a servidor.py por sockets TCP.")
