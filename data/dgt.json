@@ -65,14 +65,6 @@
   },
   {
     "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Buñol",
-    "descripcion": "un obstáculo en la calzada en CV-425 km 3.9 (Buñol)",
-    "timestamp": "2026-10-22T09:02:00.000+02:00",
-    "fin": "2027-05-31T19:00:00.000+02:00"
-  },
-  {
-    "fuente": "dgt",
     "tipo": "obras",
     "zona": "Buñol",
     "descripcion": "obras en CV-425 km 3.9 (Buñol)",
@@ -81,9 +73,9 @@
   },
   {
     "fuente": "dgt",
-    "tipo": "obras",
-    "zona": "Alborache",
-    "descripcion": "obras en CV-425 km 5.8 (Alborache)",
+    "tipo": "obstaculo",
+    "zona": "Buñol",
+    "descripcion": "un obstáculo en la calzada en CV-425 km 3.9 (Buñol)",
     "timestamp": "2026-10-22T09:02:00.000+02:00",
     "fin": "2027-05-31T19:00:00.000+02:00"
   },
@@ -106,8 +98,16 @@
   {
     "fuente": "dgt",
     "tipo": "obras",
+    "zona": "Alborache",
+    "descripcion": "obras en CV-425 km 5.8 (Alborache)",
+    "timestamp": "2026-10-22T09:02:00.000+02:00",
+    "fin": "2027-05-31T19:00:00.000+02:00"
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obras",
     "zona": "Yátova",
-    "descripcion": "obras en CV-429 km 19.3 (Yátova)",
+    "descripcion": "obras en CV-429 km 11.3 (Yátova)",
     "timestamp": "2026-11-04T07:44:00.000+01:00",
     "fin": "2027-07-31T18:30:00.000+02:00"
   },
@@ -115,7 +115,7 @@
     "fuente": "dgt",
     "tipo": "obras",
     "zona": "Yátova",
-    "descripcion": "obras en CV-429 km 11.3 (Yátova)",
+    "descripcion": "obras en CV-429 km 19.3 (Yátova)",
     "timestamp": "2026-11-04T07:44:00.000+01:00",
     "fin": "2027-07-31T18:30:00.000+02:00"
   },
@@ -233,330 +233,538 @@
   },
   {
     "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Chiva",
-    "descripcion": "un vehículo averiado o parado en A-3 km 323.0 (Chiva)",
-    "timestamp": "2026-12-05T02:29:43.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
     "tipo": "obstaculo",
-    "zona": "Cheste",
-    "descripcion": "un obstáculo en la calzada en CV-384 km 1.997 (Cheste)",
-    "timestamp": "2026-12-05T08:03:00.000+01:00",
+    "zona": "Alzira",
+    "descripcion": "un obstáculo en la calzada en CV-570 km 2.043 (Alzira)",
+    "timestamp": "2026-12-05T21:46:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "obstaculo",
     "zona": "Bétera",
-    "descripcion": "un obstáculo en la calzada en CV-310 km 6.843 (Bétera)",
-    "timestamp": "2026-12-05T08:28:00.000+01:00",
+    "descripcion": "un obstáculo en la calzada en CV-310 km 12.0 (Bétera)",
+    "timestamp": "2026-12-05T22:04:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Alzira",
+    "descripcion": "un accidente en CV-42 km 1.283 (Alzira)",
+    "timestamp": "2026-12-05T22:37:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "obstaculo",
-    "zona": "Oliva",
-    "descripcion": "un obstáculo en la calzada en N-332 km 209.922 (Oliva)",
-    "timestamp": "2026-12-05T10:17:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Yátova",
-    "descripcion": "un obstáculo en la calzada en CV-429 km 1.308 (Yátova)",
-    "timestamp": "2026-12-05T11:01:00.000+01:00",
+    "zona": "Bellreguard",
+    "descripcion": "un obstáculo en la calzada en CV-673 km 0.007 (Bellreguard)",
+    "timestamp": "2026-12-06T07:36:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "accidente",
     "zona": "Chiva",
-    "descripcion": "un accidente en CV-50 km 71.818 (Chiva)",
-    "timestamp": "2026-12-05T11:47:00.000+01:00",
+    "descripcion": "un accidente en CV-424 km 0.989 (Chiva)",
+    "timestamp": "2026-12-06T07:47:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "accidente",
-    "zona": "Higueruelas",
-    "descripcion": "un accidente en CV-345 km 15.838 (Higueruelas)",
-    "timestamp": "2026-12-05T12:39:00.000+01:00",
+    "zona": "Turís",
+    "descripcion": "un accidente en CV-50 km 57.064 (Turís)",
+    "timestamp": "2026-12-06T07:54:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Bétera",
+    "descripcion": "un obstáculo en la calzada en CV-310 km 8.648 (Bétera)",
+    "timestamp": "2026-12-06T08:17:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Buñol",
+    "descripcion": "un obstáculo en la calzada en CV-425 km 2.003 (Buñol)",
+    "timestamp": "2026-12-06T08:42:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Real",
+    "descripcion": "un obstáculo en la calzada en CV-50 km 49.266 (Real)",
+    "timestamp": "2026-12-06T09:25:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "accidente",
-    "zona": "Oliva",
-    "descripcion": "un accidente en N-332 km 209.922 (Oliva)",
-    "timestamp": "2026-12-05T13:31:00.000+01:00",
+    "zona": "Sagunt/Sagunto",
+    "descripcion": "un accidente en N-234 km 3.19 (Sagunt/Sagunto)",
+    "timestamp": "2026-12-06T09:29:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Tavernes de la Valldigna",
+    "descripcion": "un obstáculo en la calzada en CV-603 km 6.453 (Tavernes de la Valldigna)",
+    "timestamp": "2026-12-06T10:30:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Chelva",
+    "descripcion": "un accidente en CV-35 km 66.307 (Chelva)",
+    "timestamp": "2026-12-06T10:35:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Siete Aguas",
+    "descripcion": "un accidente en A-3 km 302.527 (Siete Aguas)",
+    "timestamp": "2026-12-06T11:03:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Requena",
+    "descripcion": "un obstáculo en la calzada en N-3 km 274.495 (Requena)",
+    "timestamp": "2026-12-06T11:11:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Alfafar",
+    "descripcion": "un accidente en CV-401 km 3.373 (Alfafar)",
+    "timestamp": "2026-12-06T11:13:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Bétera",
+    "descripcion": "un obstáculo en la calzada en CV-336 km 10.73 (Bétera)",
+    "timestamp": "2026-12-06T11:26:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Paterna",
+    "descripcion": "un obstáculo en la calzada en CV-35 km 8.829 (Paterna)",
+    "timestamp": "2026-12-06T11:46:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Bétera",
+    "descripcion": "un obstáculo en la calzada en CV-336 km 10.069 (Bétera)",
+    "timestamp": "2026-12-06T12:02:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Silla",
+    "descripcion": "un obstáculo en la calzada en A-7 km 354.95 (Silla)",
+    "timestamp": "2026-12-06T12:06:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Paterna",
+    "descripcion": "un accidente en VS-CV-35-D km 8.682 (Paterna)",
+    "timestamp": "2026-12-06T13:03:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Bétera",
+    "descripcion": "un obstáculo en la calzada en CV-336 km 9.076 (Bétera)",
+    "timestamp": "2026-12-06T13:27:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Utiel",
+    "descripcion": "un accidente en A-3 km 271.675 (Utiel)",
+    "timestamp": "2026-12-06T13:26:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Llíria",
+    "descripcion": "un obstáculo en la calzada en CV-35 km 33.996 (Llíria)",
+    "timestamp": "2026-12-06T14:19:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "València",
+    "descripcion": "un accidente en CV-500 km 0.0 (València)",
+    "timestamp": "2026-12-06T14:22:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Paterna",
+    "descripcion": "un obstáculo en la calzada en CV-35 km 8.025 (Paterna)",
+    "timestamp": "2026-12-06T14:44:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "accidente",
     "zona": "Casinos",
-    "descripcion": "un accidente en CV-380 km 23.07 (Casinos)",
-    "timestamp": "2026-12-05T13:32:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Paterna",
-    "descripcion": "un obstáculo en la calzada en A-7 km 328.006 (Paterna)",
-    "timestamp": "2026-12-05T13:43:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Sagunt/Sagunto",
-    "descripcion": "un obstáculo en la calzada en AP-7 km 470.662 (Sagunt/Sagunto)",
-    "timestamp": "2026-12-05T13:49:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Sagunt/Sagunto",
-    "descripcion": "un vehículo averiado o parado en AP-7 km 470.584 (Sagunt/Sagunto)",
-    "timestamp": "2026-12-05T13:57:24.000+01:00",
+    "descripcion": "un accidente en CV-345 km 3.491 (Casinos)",
+    "timestamp": "2026-12-06T14:42:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "accidente",
-    "zona": "Serra",
-    "descripcion": "un accidente en CV-328 km 2.111 (Serra)",
-    "timestamp": "2026-12-05T14:25:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Venta del Moro",
-    "descripcion": "un obstáculo en la calzada en A-3 km 258.974 (Venta del Moro)",
-    "timestamp": "2026-12-05T14:28:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Picassent",
-    "descripcion": "un obstáculo en la calzada en A-7 km 348.01 (Picassent)",
-    "timestamp": "2026-12-05T15:13:00.000+01:00",
+    "zona": "Aldaia",
+    "descripcion": "un accidente en A-7 km 339.003 (Aldaia)",
+    "timestamp": "2026-12-06T14:49:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "accidente",
-    "zona": "Serra",
-    "descripcion": "un accidente en CV-310 km 22.602 (Serra)",
-    "timestamp": "2026-12-05T15:39:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Godelleta",
-    "descripcion": "un obstáculo en la calzada en CV-424 km 12.983 (Godelleta)",
-    "timestamp": "2026-12-05T15:57:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Paterna",
-    "descripcion": "un vehículo averiado o parado en CV-368 km 1.038 (Paterna)",
-    "timestamp": "2026-12-05T16:17:19.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Albaida",
-    "descripcion": "un vehículo averiado o parado en A-7 km 425.643 (Albaida)",
-    "timestamp": "2026-12-05T16:26:21.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Cofrentes",
-    "descripcion": "un obstáculo en la calzada en N-330 km 148.993 (Cofrentes)",
-    "timestamp": "2026-12-05T16:30:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Vallada",
-    "descripcion": "un vehículo averiado o parado en A-35 km 31.099 (Vallada)",
-    "timestamp": "2026-12-05T16:55:28.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Sagunt/Sagunto",
-    "descripcion": "un vehículo averiado o parado en CV-309 km 7.341 (Sagunt/Sagunto)",
-    "timestamp": "2026-12-05T16:59:39.000+01:00",
+    "zona": "Torrent",
+    "descripcion": "un accidente en A-7 km 341.236 (Torrent)",
+    "timestamp": "2026-12-06T14:55:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "accidente",
-    "zona": "Mislata",
-    "descripcion": "un accidente en VS-A-3-C km 351.097 (Mislata)",
-    "timestamp": "2026-12-05T16:47:00.000+01:00",
+    "zona": "Aldaia",
+    "descripcion": "un accidente en A-7 km 339.003 (Aldaia)",
+    "timestamp": "2026-12-06T15:02:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
-    "zona": "Moixent/Mogente",
-    "descripcion": "un vehículo averiado o parado en A-35 km 18.776 (Moixent/Mogente)",
-    "timestamp": "2026-12-05T17:08:13.000+01:00",
+    "zona": "Riba-roja de Túria",
+    "descripcion": "un vehículo averiado o parado en VS-A-3-C km 338.716 (Riba-roja de Túria)",
+    "timestamp": "2026-12-06T15:01:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Villargordo del Cabriel",
-    "descripcion": "un vehículo averiado o parado en A-3 km 248.376 (Villargordo del Cabriel)",
-    "timestamp": "2026-12-05T17:17:12.000+01:00",
+    "tipo": "accidente",
+    "zona": "Utiel",
+    "descripcion": "un accidente en A-3 km 271.311 (Utiel)",
+    "timestamp": "2026-12-06T15:15:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "l'Alcúdia",
-    "descripcion": "un obstáculo en la calzada en A-7 km 373.002 (l'Alcúdia)",
-    "timestamp": "2026-12-05T17:12:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "obstaculo",
-    "zona": "Gandia",
-    "descripcion": "un obstáculo en la calzada en AP-7 km 577.891 (Gandia)",
-    "timestamp": "2026-12-05T17:15:00.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "retencion",
-    "zona": "Quart de Poblet",
-    "descripcion": "una retención en CV-30 km 0.0 (Quart de Poblet)",
-    "timestamp": "2026-12-05T17:21:19.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "retencion",
-    "zona": "Xirivella",
-    "descripcion": "una retención en VS-V-30-C km 8.88 (Xirivella)",
-    "timestamp": "2026-12-05T17:21:40.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "retencion",
-    "zona": "Mislata",
-    "descripcion": "una retención en V-30 km 10.0 (Mislata)",
-    "timestamp": "2026-12-05T17:21:40.000+01:00",
-    "fin": null
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "vehiculo_parado",
+    "tipo": "accidente",
     "zona": "Chiva",
-    "descripcion": "un vehículo averiado o parado en A-3 km 336.753 (Chiva)",
-    "timestamp": "2026-12-05T17:28:42.000+01:00",
+    "descripcion": "un accidente en A-7 km 340.026 (Chiva)",
+    "timestamp": "2026-12-06T16:01:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Massanassa",
-    "descripcion": "un vehículo averiado o parado en V-31 km 8.92 (Massanassa)",
-    "timestamp": "2026-12-05T17:29:20.000+01:00",
+    "tipo": "accidente",
+    "zona": "Manises",
+    "descripcion": "un accidente en A-7 km 330.001 (Manises)",
+    "timestamp": "2026-12-06T16:04:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
-    "tipo": "vehiculo_parado",
-    "zona": "Alboraia/Alboraya",
-    "descripcion": "un vehículo averiado o parado en CV-312 km 0.0 (Alboraia/Alboraya)",
-    "timestamp": "2026-12-05T17:29:26.000+01:00",
+    "tipo": "accidente",
+    "zona": "Godella",
+    "descripcion": "un accidente en CV-307 km 0.415 (Godella)",
+    "timestamp": "2026-12-06T16:08:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "obstaculo",
-    "zona": "Alzira",
-    "descripcion": "un obstáculo en la calzada en CV-510 km 0.565 (Alzira)",
-    "timestamp": "2026-12-05T17:32:00.000+01:00",
+    "zona": "Chiva",
+    "descripcion": "un obstáculo en la calzada en A-3 km 334.019 (Chiva)",
+    "timestamp": "2026-12-06T16:10:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Torrent",
+    "descripcion": "un accidente en A-7 km 343.732 (Torrent)",
+    "timestamp": "2026-12-06T16:09:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
-    "zona": "Silla",
-    "descripcion": "un vehículo averiado o parado en A-7 km 355.401 (Silla)",
-    "timestamp": "2026-12-05T17:37:44.000+01:00",
+    "zona": "Albuixech",
+    "descripcion": "un vehículo averiado o parado en V-21 km 10.27 (Albuixech)",
+    "timestamp": "2026-12-06T16:33:25.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Godelleta",
+    "descripcion": "un accidente en CV-424 km 7.978 (Godelleta)",
+    "timestamp": "2026-12-06T16:24:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Estivella",
+    "descripcion": "un obstáculo en la calzada en A-23 km 10.385 (Estivella)",
+    "timestamp": "2026-12-06T16:27:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Cheste",
+    "descripcion": "un accidente en A-3 km 331.824 (Cheste)",
+    "timestamp": "2026-12-06T17:01:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Mislata",
+    "descripcion": "un obstáculo en la calzada en VS-V-30-C km 9.879 (Mislata)",
+    "timestamp": "2026-12-06T17:02:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Sagunt/Sagunto",
+    "descripcion": "un obstáculo en la calzada en CV-309 km 7.925 (Sagunt/Sagunto)",
+    "timestamp": "2026-12-06T17:00:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Riba-roja de Túria",
+    "descripcion": "un accidente en A-3 km 337.994 (Riba-roja de Túria)",
+    "timestamp": "2026-12-06T17:17:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
-    "zona": "Benifaió",
-    "descripcion": "un vehículo averiado o parado en CV-520 km 2.716 (Benifaió)",
-    "timestamp": "2026-12-05T17:38:59.000+01:00",
+    "zona": "Estivella",
+    "descripcion": "un vehículo averiado o parado en A-23 km 11.035 (Estivella)",
+    "timestamp": "2026-12-06T17:33:34.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Requena",
+    "descripcion": "un obstáculo en la calzada en A-3 km 296.006 (Requena)",
+    "timestamp": "2026-12-06T17:36:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Dos Aguas",
+    "descripcion": "un accidente en CV-435 km 12.458 (Dos Aguas)",
+    "timestamp": "2026-12-06T17:32:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Riba-roja de Túria",
+    "descripcion": "un obstáculo en la calzada en A-3 km 339.997 (Riba-roja de Túria)",
+    "timestamp": "2026-12-06T17:42:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Alginet",
+    "descripcion": "un accidente en A-7 km 366.011 (Alginet)",
+    "timestamp": "2026-12-06T17:44:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Ontinyent",
+    "descripcion": "un obstáculo en la calzada en CV-81 km 5.619 (Ontinyent)",
+    "timestamp": "2026-12-06T17:47:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Alginet",
+    "descripcion": "un vehículo averiado o parado en A-7 km 366.205 (Alginet)",
+    "timestamp": "2026-12-06T17:50:54.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Picassent",
+    "descripcion": "un accidente en A-7 km 348.922 (Picassent)",
+    "timestamp": "2026-12-06T17:58:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
     "zona": "Picassent",
-    "descripcion": "un vehículo averiado o parado en V-31R km 2.358 (Picassent)",
-    "timestamp": "2026-12-05T17:39:25.000+01:00",
+    "descripcion": "un vehículo averiado o parado en A-7 km 358.482 (Picassent)",
+    "timestamp": "2026-12-06T18:05:12.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
-    "zona": "Alzira",
-    "descripcion": "un vehículo averiado o parado en CV-41 km 0.737 (Alzira)",
-    "timestamp": "2026-12-05T17:44:14.000+01:00",
+    "zona": "València",
+    "descripcion": "un vehículo averiado o parado en CV-500 km 2.466 (València)",
+    "timestamp": "2026-12-06T18:10:35.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
-    "zona": "Canals",
-    "descripcion": "un vehículo averiado o parado en A-7 km 405.893 (Canals)",
-    "timestamp": "2026-12-05T17:45:41.000+01:00",
+    "zona": "Torrent",
+    "descripcion": "un vehículo averiado o parado en A-7 km 342.905 (Torrent)",
+    "timestamp": "2026-12-06T18:09:25.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
-    "zona": "Paterna",
-    "descripcion": "un vehículo averiado o parado en CV-35 km 4.847 (Paterna)",
-    "timestamp": "2026-12-05T17:47:35.000+01:00",
+    "zona": "Requena",
+    "descripcion": "un vehículo averiado o parado en N-322 km 427.874 (Requena)",
+    "timestamp": "2026-12-06T18:13:04.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Ontinyent",
+    "descripcion": "un accidente en CV-81 km 4.92 (Ontinyent)",
+    "timestamp": "2026-12-06T18:10:00.000+01:00",
     "fin": null
   },
   {
     "fuente": "dgt",
     "tipo": "vehiculo_parado",
-    "zona": "Enguera",
-    "descripcion": "un vehículo averiado o parado en CV-590 km 49.146 (Enguera)",
-    "timestamp": "2026-12-05T17:49:38.000+01:00",
+    "zona": "Pedralba",
+    "descripcion": "un vehículo averiado o parado en CV-380 km 12.724 (Pedralba)",
+    "timestamp": "2026-12-06T18:20:40.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "obstaculo",
+    "zona": "Albalat dels Tarongers",
+    "descripcion": "un obstáculo en la calzada en A-23 km 8.003 (Albalat dels Tarongers)",
+    "timestamp": "2026-12-06T18:22:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Oliva",
+    "descripcion": "un vehículo averiado o parado en N-332 km 213.541 (Oliva)",
+    "timestamp": "2026-12-06T18:23:31.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Ontinyent",
+    "descripcion": "un vehículo averiado o parado en CV-81 km 7.3 (Ontinyent)",
+    "timestamp": "2026-12-06T18:25:56.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Albuixech",
+    "descripcion": "un vehículo averiado o parado en V-21 km 11.385 (Albuixech)",
+    "timestamp": "2026-12-06T18:26:14.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Oliva",
+    "descripcion": "un accidente en N-332 km 205.698 (Oliva)",
+    "timestamp": "2026-12-06T18:25:00.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Massalfassar",
+    "descripcion": "un vehículo averiado o parado en V-21 km 9.455 (Massalfassar)",
+    "timestamp": "2026-12-06T18:27:22.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Torrent",
+    "descripcion": "un vehículo averiado o parado en CV-403 km 4.73 (Torrent)",
+    "timestamp": "2026-12-06T18:29:26.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Oliva",
+    "descripcion": "un vehículo averiado o parado en N-332 km 205.787 (Oliva)",
+    "timestamp": "2026-12-06T18:30:52.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "vehiculo_parado",
+    "zona": "Xeresa",
+    "descripcion": "un vehículo averiado o parado en N-332 km 229.372 (Xeresa)",
+    "timestamp": "2026-12-06T18:31:02.000+01:00",
+    "fin": null
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "accidente",
+    "zona": "Buñol",
+    "descripcion": "un accidente en A-3 km 310.951 (Buñol)",
+    "timestamp": "2026-12-06T18:33:00.000+01:00",
     "fin": null
   }
 ]

@@ -22,10 +22,10 @@
   {
     "fuente": "dgt",
     "tipo": "trafico",
-    "subtipo": "obstaculo",
-    "zona": "Paterna",
-    "descripcion": "un obstáculo en la calzada en A-7 km 328.006 (Paterna)",
-    "inicio": "2026-12-05T13:43:00+01:00",
+    "subtipo": "accidente",
+    "zona": "Alfafar",
+    "descripcion": "un accidente en CV-401 km 3.373 (Alfafar)",
+    "inicio": "2026-12-06T11:13:00+01:00",
     "fin": null,
     "detalles": {}
   },
@@ -33,19 +33,19 @@
     "fuente": "dgt",
     "tipo": "trafico",
     "subtipo": "obstaculo",
-    "zona": "Picassent",
-    "descripcion": "un obstáculo en la calzada en A-7 km 348.01 (Picassent)",
-    "inicio": "2026-12-05T15:13:00+01:00",
+    "zona": "Paterna",
+    "descripcion": "un obstáculo en la calzada en CV-35 km 8.829 (Paterna)",
+    "inicio": "2026-12-06T11:46:00+01:00",
     "fin": null,
     "detalles": {}
   },
   {
     "fuente": "dgt",
     "tipo": "trafico",
-    "subtipo": "vehiculo_parado",
-    "zona": "Paterna",
-    "descripcion": "un vehículo averiado o parado en CV-368 km 1.038 (Paterna)",
-    "inicio": "2026-12-05T16:17:19+01:00",
+    "subtipo": "obstaculo",
+    "zona": "Silla",
+    "descripcion": "un obstáculo en la calzada en A-7 km 354.95 (Silla)",
+    "inicio": "2026-12-06T12:06:00+01:00",
     "fin": null,
     "detalles": {}
   },
@@ -53,69 +53,119 @@
     "fuente": "dgt",
     "tipo": "trafico",
     "subtipo": "accidente",
+    "zona": "Paterna",
+    "descripcion": "un accidente en VS-CV-35-D km 8.682 (Paterna)",
+    "inicio": "2026-12-06T13:03:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "accidente",
+    "zona": "València",
+    "descripcion": "un accidente en CV-500 km 0.0 (València)",
+    "inicio": "2026-12-06T14:22:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "obstaculo",
+    "zona": "Paterna",
+    "descripcion": "un obstáculo en la calzada en CV-35 km 8.025 (Paterna)",
+    "inicio": "2026-12-06T14:44:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "accidente",
+    "zona": "Aldaia",
+    "descripcion": "un accidente en A-7 km 339.003 (Aldaia)",
+    "inicio": "2026-12-06T14:49:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "accidente",
+    "zona": "Torrent",
+    "descripcion": "un accidente en A-7 km 341.236 (Torrent)",
+    "inicio": "2026-12-06T14:55:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "accidente",
+    "zona": "Aldaia",
+    "descripcion": "un accidente en A-7 km 339.003 (Aldaia)",
+    "inicio": "2026-12-06T15:02:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "accidente",
+    "zona": "Manises",
+    "descripcion": "un accidente en A-7 km 330.001 (Manises)",
+    "inicio": "2026-12-06T16:04:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "accidente",
+    "zona": "Godella",
+    "descripcion": "un accidente en CV-307 km 0.415 (Godella)",
+    "inicio": "2026-12-06T16:08:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "accidente",
+    "zona": "Torrent",
+    "descripcion": "un accidente en A-7 km 343.732 (Torrent)",
+    "inicio": "2026-12-06T16:09:00+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "vehiculo_parado",
+    "zona": "Albuixech",
+    "descripcion": "un vehículo averiado o parado en V-21 km 10.27 (Albuixech)",
+    "inicio": "2026-12-06T16:33:25+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "obstaculo",
     "zona": "Mislata",
-    "descripcion": "un accidente en VS-A-3-C km 351.097 (Mislata)",
-    "inicio": "2026-12-05T16:47:00+01:00",
+    "descripcion": "un obstáculo en la calzada en VS-V-30-C km 9.879 (Mislata)",
+    "inicio": "2026-12-06T17:02:00+01:00",
     "fin": null,
     "detalles": {}
   },
   {
     "fuente": "dgt",
     "tipo": "trafico",
-    "subtipo": "retencion",
-    "zona": "Quart de Poblet",
-    "descripcion": "una retención en CV-30 km 0.0 (Quart de Poblet)",
-    "inicio": "2026-12-05T17:21:19+01:00",
-    "fin": null,
-    "detalles": {}
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "trafico",
-    "subtipo": "retencion",
-    "zona": "Xirivella",
-    "descripcion": "una retención en VS-V-30-C km 8.88 (Xirivella)",
-    "inicio": "2026-12-05T17:21:40+01:00",
-    "fin": null,
-    "detalles": {}
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "trafico",
-    "subtipo": "retencion",
-    "zona": "Mislata",
-    "descripcion": "una retención en V-30 km 10.0 (Mislata)",
-    "inicio": "2026-12-05T17:21:40+01:00",
-    "fin": null,
-    "detalles": {}
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "trafico",
-    "subtipo": "vehiculo_parado",
-    "zona": "Massanassa",
-    "descripcion": "un vehículo averiado o parado en V-31 km 8.92 (Massanassa)",
-    "inicio": "2026-12-05T17:29:20+01:00",
-    "fin": null,
-    "detalles": {}
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "trafico",
-    "subtipo": "vehiculo_parado",
-    "zona": "Alboraya",
-    "descripcion": "un vehículo averiado o parado en CV-312 km 0.0 (Alboraia/Alboraya)",
-    "inicio": "2026-12-05T17:29:26+01:00",
-    "fin": null,
-    "detalles": {}
-  },
-  {
-    "fuente": "dgt",
-    "tipo": "trafico",
-    "subtipo": "vehiculo_parado",
-    "zona": "Silla",
-    "descripcion": "un vehículo averiado o parado en A-7 km 355.401 (Silla)",
-    "inicio": "2026-12-05T17:37:44+01:00",
+    "subtipo": "accidente",
+    "zona": "Picassent",
+    "descripcion": "un accidente en A-7 km 348.922 (Picassent)",
+    "inicio": "2026-12-06T17:58:00+01:00",
     "fin": null,
     "detalles": {}
   },
@@ -124,8 +174,8 @@
     "tipo": "trafico",
     "subtipo": "vehiculo_parado",
     "zona": "Picassent",
-    "descripcion": "un vehículo averiado o parado en V-31R km 2.358 (Picassent)",
-    "inicio": "2026-12-05T17:39:25+01:00",
+    "descripcion": "un vehículo averiado o parado en A-7 km 358.482 (Picassent)",
+    "inicio": "2026-12-06T18:05:12+01:00",
     "fin": null,
     "detalles": {}
   },
@@ -133,9 +183,49 @@
     "fuente": "dgt",
     "tipo": "trafico",
     "subtipo": "vehiculo_parado",
-    "zona": "Paterna",
-    "descripcion": "un vehículo averiado o parado en CV-35 km 4.847 (Paterna)",
-    "inicio": "2026-12-05T17:47:35+01:00",
+    "zona": "València",
+    "descripcion": "un vehículo averiado o parado en CV-500 km 2.466 (València)",
+    "inicio": "2026-12-06T18:10:35+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "vehiculo_parado",
+    "zona": "Torrent",
+    "descripcion": "un vehículo averiado o parado en A-7 km 342.905 (Torrent)",
+    "inicio": "2026-12-06T18:09:25+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "vehiculo_parado",
+    "zona": "Albuixech",
+    "descripcion": "un vehículo averiado o parado en V-21 km 11.385 (Albuixech)",
+    "inicio": "2026-12-06T18:26:14+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "vehiculo_parado",
+    "zona": "Massalfassar",
+    "descripcion": "un vehículo averiado o parado en V-21 km 9.455 (Massalfassar)",
+    "inicio": "2026-12-06T18:27:22+01:00",
+    "fin": null,
+    "detalles": {}
+  },
+  {
+    "fuente": "dgt",
+    "tipo": "trafico",
+    "subtipo": "vehiculo_parado",
+    "zona": "Torrent",
+    "descripcion": "un vehículo averiado o parado en CV-403 km 4.73 (Torrent)",
+    "inicio": "2026-12-06T18:29:26+01:00",
     "fin": null,
     "detalles": {}
   },
@@ -478,178 +568,10 @@
   {
     "fuente": "valenbisi",
     "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Plaza Ayuntamiento - Cotanda",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Plaza Ayuntamiento - Cotanda",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 27,
-      "total": 27
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Hospital Nueva Fe (administración)",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Hospital Nueva Fe (administración)",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 30,
-      "total": 30
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Doctor Vicente Zaragozá - Emilio Baró",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Doctor Vicente Zaragozá - Emilio Baró",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 18,
-      "total": 18
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
     "subtipo": "sin_huecos",
-    "zona": "Malvarrosa - Río Tajo",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Malvarrosa - Río Tajo",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 15,
-      "huecos_libres": 0,
-      "total": 15
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_huecos",
-    "zona": "Baleares - Río Escalona",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Baleares - Río Escalona",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 15,
-      "huecos_libres": 0,
-      "total": 15
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_huecos",
-    "zona": "Menorca - Baleares",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Menorca - Baleares",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 19,
-      "huecos_libres": 0,
-      "total": 20
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Av. Campanar (La Fe)",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Av. Campanar (La Fe)",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 30,
-      "total": 30
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Barcas, 11",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Barcas, 11",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 25,
-      "total": 26
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_huecos",
-    "zona": "Don Vicente Guillot - Progreso",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Don Vicente Guillot - Progreso",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 15,
-      "huecos_libres": 0,
-      "total": 15
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_huecos",
-    "zona": "Vicent Vidal - Pintor Maella",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Vicent Vidal - Pintor Maella",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 19,
-      "huecos_libres": 0,
-      "total": 20
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Av. Puerto - Doctor Manuel Candela",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Av. Puerto - Doctor Manuel Candela",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 19,
-      "total": 19
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Archiduque Carlos - José María Mortes Lerma",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Archiduque Carlos - José María Mortes Lerma",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 15,
-      "total": 15
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_huecos",
-    "zona": "Albalat dels Tarongers - Paseo Facultades",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Albalat dels Tarongers - Paseo Facultades",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Plaza San Felipe Neri (Mercado Algirós)",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Plaza San Felipe Neri (Mercado Algirós)",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 20,
@@ -661,14 +583,252 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Rubén Darío - Plaza Fray Luis Colomer",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Rubén Darío - Plaza Fray Luis Colomer",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Alberique, 18 (Abastos)",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Alberique, 18 (Abastos)",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
-      "huecos_libres": 15,
+      "huecos_libres": 23,
+      "total": 23
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "San Vicente Martir - Doctor Vilá Barberá",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de San Vicente Martir - Doctor Vilá Barberá",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 20,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Antigua: General Urrutia - Av. de la Plata",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Antigua: General Urrutia - Av. de la Plata",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 18,
+      "huecos_libres": 0,
+      "total": 19
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "República Argentina - Campoamor",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de República Argentina - Campoamor",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 24,
+      "huecos_libres": 0,
+      "total": 25
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Aragón - Ernesto Ferrer",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Aragón - Ernesto Ferrer",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 20,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Pío XII - Monestir de Poblet",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Pío XII - Monestir de Poblet",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 20,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Ebanista Caselles - Ausias March",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Ebanista Caselles - Ausias March",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 15,
+      "huecos_libres": 0,
       "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Barcas, 11",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Barcas, 11",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 25,
+      "total": 26
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Aragón - Vicente Sancho Tello",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Aragón - Vicente Sancho Tello",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 20,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Av. Puerto 61-63",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Av. Puerto 61-63",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 20,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Guillem de Anglesola - Av. Puerto",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Guillem de Anglesola - Av. Puerto",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 24,
+      "huecos_libres": 0,
+      "total": 25
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Ramiro de Maeztu - Peris Brell",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Ramiro de Maeztu - Peris Brell",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 14,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Av. Puerto - Doctor Manuel Candela",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Av. Puerto - Doctor Manuel Candela",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 19,
+      "huecos_libres": 0,
+      "total": 19
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Blasco Ibañez - Poeta Durán Tortajada",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Blasco Ibañez - Poeta Durán Tortajada",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 38,
+      "huecos_libres": 0,
+      "total": 38
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Justo y Pastor - Duque de Gaeta",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Justo y Pastor - Duque de Gaeta",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 15,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Blasco Ibañez - Mestre Ripoll",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Blasco Ibañez - Mestre Ripoll",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 20,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Albalat dels Tarongers - Paseo Facultades",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Albalat dels Tarongers - Paseo Facultades",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 20,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Albalat dels Tarongers - Professor Ernest Lluch",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Albalat dels Tarongers - Professor Ernest Lluch",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 25,
+      "total": 25
     }
   },
   {
@@ -677,7 +837,7 @@
     "subtipo": "sin_bicis",
     "zona": "Aularios Universidad de Valencia",
     "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Aularios Universidad de Valencia",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
@@ -689,9 +849,23 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Valle de la Ballestera - Hospital Nueve de Octubre",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Valle de la Ballestera - Hospital Nueve de Octubre",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "UPV Caminos",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de UPV Caminos",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 38,
+      "total": 38
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Pérez Galdós - Marqués de Zenete",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Pérez Galdós - Marqués de Zenete",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
@@ -702,10 +876,150 @@
   {
     "fuente": "valenbisi",
     "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Músico Hipólito Martínez - Diógenes López Mecho",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Músico Hipólito Martínez - Diógenes López Mecho",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 15,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Alfahuir - José Chabas Bordehore",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Alfahuir - José Chabas Bordehore",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 19,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Alfahuir - Duque de Mandas",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Alfahuir - Duque de Mandas",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 20,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "La Vall d'Albaida - Corts Valencianes",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de La Vall d'Albaida - Corts Valencianes",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Reina Doña María - Cádiz",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Reina Doña María - Cádiz",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 15,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Doctor Lluch - Virgen del Sufragio",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Doctor Lluch - Virgen del Sufragio",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 14,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Ausias March - Av. de la Plata",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Ausias March - Av. de la Plata",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 17,
+      "huecos_libres": 0,
+      "total": 18
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Alcudia de Crespins - Pedro Patricio Mey",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Alcudia de Crespins - Pedro Patricio Mey",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 13,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Ángel Villena - Ausias March",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Ángel Villena - Ausias March",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 15,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Pechina - Teruel",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Pechina - Teruel",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 20,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Gaspar Aguilar - Músico Penella",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Gaspar Aguilar - Músico Penella",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 17,
+      "huecos_libres": 0,
+      "total": 17
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Archiduque Carlos - José María Mortes Lerma",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Archiduque Carlos - José María Mortes Lerma",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
@@ -717,9 +1031,9 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "San Vicente Martir - Doctor Vilá Barberá",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de San Vicente Martir - Doctor Vilá Barberá",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Valle de la Ballestera - Hospital Nueve de Octubre",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Valle de la Ballestera - Hospital Nueve de Octubre",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
@@ -730,14 +1044,28 @@
   {
     "fuente": "valenbisi",
     "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "San Francisco de Paula - Castell de Pop",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de San Francisco de Paula - Castell de Pop",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 15,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Autopista del Saler - Puente Monteolivete",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Autopista del Saler - Puente Monteolivete",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Jorge Comin (Metge) - Terrateig",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Jorge Comin (Metge) - Terrateig",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
-      "huecos_libres": 0,
+      "huecos_libres": 20,
       "total": 20
     }
   },
@@ -745,9 +1073,65 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_huecos",
-    "zona": "Alfahuir - José Chabas Bordehore",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Alfahuir - José Chabas Bordehore",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "San Vicente Paul - Santiago Rusiñol",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de San Vicente Paul - Santiago Rusiñol",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 15,
+      "huecos_libres": 0,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Tres Cruces - Pio XI",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Tres Cruces - Pio XI",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 15,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Tres Cruces - Músico Ayllón",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Tres Cruces - Músico Ayllón",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 15,
+      "total": 15
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Padre Esteban Pernet - Casa Misericordia",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Padre Esteban Pernet - Casa Misericordia",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 17,
+      "total": 18
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_huecos",
+    "zona": "Moreras - Rona de Nazaret",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Moreras - Rona de Nazaret",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 19,
@@ -759,107 +1143,37 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Masquefa, 42 - 44",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Masquefa, 42 - 44",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Fernando el Católico - Erudito Orellana",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Fernando el Católico - Erudito Orellana",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
-      "huecos_libres": 15,
-      "total": 15
+      "huecos_libres": 19,
+      "total": 19
     }
   },
   {
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_huecos",
-    "zona": "Gran Canaria - Ingeniero Manuel Maese",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Gran Canaria - Ingeniero Manuel Maese",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Plaza de la Reina - Mar",
+    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Plaza de la Reina - Mar",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
-      "bicis_libres": 15,
+      "bicis_libres": 9,
       "huecos_libres": 0,
-      "total": 15
+      "total": 9
     }
   },
   {
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Pío XII - Monestir de Poblet",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Pío XII - Monestir de Poblet",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 20,
-      "total": 20
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Zapadores, 23",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Zapadores, 23",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 15,
-      "total": 15
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_huecos",
-    "zona": "Ausias March - Av. de la Plata",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Ausias March - Av. de la Plata",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 18,
-      "huecos_libres": 0,
-      "total": 18
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_huecos",
-    "zona": "Reina Doña María - Cádiz",
-    "descripcion": "no había hueco para dejar la bici en la estación de Valenbisi de Reina Doña María - Cádiz",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 15,
-      "huecos_libres": 0,
-      "total": 15
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Pío XII - Campanar",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Pío XII - Campanar",
-    "inicio": "2026-12-05T17:51:26+01:00",
-    "fin": null,
-    "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 20,
-      "total": 20
-    }
-  },
-  {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Aitana - Florista",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Aitana - Florista",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Quart - Fernando el Católico",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Quart - Fernando el Católico",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
@@ -871,9 +1185,37 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Levante U.D. - Ecuador",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Levante U.D. - Ecuador",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Regne de Valencia - Doctor Sumsi",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Regne de Valencia - Doctor Sumsi",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 17,
+      "total": 17
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Autopista del Saler - Puente Monteolivete",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Autopista del Saler - Puente Monteolivete",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 0,
+      "total": 20
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "La Vall d'Albaida - Corts Valencianes",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de La Vall d'Albaida - Corts Valencianes",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
@@ -885,9 +1227,23 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Jorge Comin (Metge) - Terrateig",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Jorge Comin (Metge) - Terrateig",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Albacete - Maluquer",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Albacete - Maluquer",
+    "inicio": "2026-12-06T18:35:57+01:00",
+    "fin": null,
+    "detalles": {
+      "bicis_libres": 0,
+      "huecos_libres": 18,
+      "total": 18
+    }
+  },
+  {
+    "fuente": "valenbisi",
+    "tipo": "bici",
+    "subtipo": "sin_bicis",
+    "zona": "Tres Cruces - Hospital General",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Tres Cruces - Hospital General",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
@@ -899,28 +1255,70 @@
     "fuente": "valenbisi",
     "tipo": "bici",
     "subtipo": "sin_bicis",
-    "zona": "Doctor Nicasio Benlloch - L'Horta Sud",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Doctor Nicasio Benlloch - L'Horta Sud",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "zona": "Tres Cruces - Jose Maria Mortes Lerma",
+    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Tres Cruces - Jose Maria Mortes Lerma",
+    "inicio": "2026-12-06T18:35:57+01:00",
     "fin": null,
     "detalles": {
       "bicis_libres": 0,
-      "huecos_libres": 15,
-      "total": 15
+      "huecos_libres": 20,
+      "total": 20
     }
   },
   {
-    "fuente": "valenbisi",
-    "tipo": "bici",
-    "subtipo": "sin_bicis",
-    "zona": "Tomas de Villarroya - San Vicente",
-    "descripcion": "no quedaba ninguna bici en la estación de Valenbisi de Tomas de Villarroya - San Vicente",
-    "inicio": "2026-12-05T17:51:26+01:00",
+    "fuente": "aemet",
+    "tipo": "meteo",
+    "subtipo": "lluvia",
+    "zona": "Lliria",
+    "descripcion": "estaba lloviendo con fuerza en Lliria (5.399999999999999 mm en la última hora)",
+    "inicio": "2026-12-06T17:00:00+01:00",
     "fin": null,
     "detalles": {
-      "bicis_libres": 0,
-      "huecos_libres": 18,
-      "total": 18
+      "lluvia_mm": 5.399999999999999,
+      "racha_kmh": 8,
+      "temperatura": 10.1
+    }
+  },
+  {
+    "fuente": "aemet",
+    "tipo": "meteo",
+    "subtipo": "lluvia",
+    "zona": "Valencia/Aeropuerto",
+    "descripcion": "estaba lloviendo con fuerza en Valencia/Aeropuerto (10.4 mm en la última hora)",
+    "inicio": "2026-12-06T17:00:00+01:00",
+    "fin": null,
+    "detalles": {
+      "lluvia_mm": 10.4,
+      "racha_kmh": 28,
+      "temperatura": 11.8
+    }
+  },
+  {
+    "fuente": "aemet",
+    "tipo": "meteo",
+    "subtipo": "lluvia",
+    "zona": "Valencia Dt",
+    "descripcion": "estaba lloviendo con fuerza en Valencia Dt (22.4 mm en la última hora)",
+    "inicio": "2026-12-06T17:00:00+01:00",
+    "fin": null,
+    "detalles": {
+      "lluvia_mm": 22.4,
+      "racha_kmh": 26,
+      "temperatura": 11.8
+    }
+  },
+  {
+    "fuente": "aemet",
+    "tipo": "meteo",
+    "subtipo": "lluvia",
+    "zona": "Sagunto",
+    "descripcion": "estaba lloviendo con fuerza en Sagunto (2.2 mm en la última hora)",
+    "inicio": "2026-12-06T13:00:00+01:00",
+    "fin": null,
+    "detalles": {
+      "lluvia_mm": 2.2,
+      "racha_kmh": 0,
+      "temperatura": 11.7
     }
   }
 ]
